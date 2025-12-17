@@ -8,5 +8,13 @@
     "paths": {
       "~/*": ["src/*"]
     }
-  }
+  },
+  "include": [
+    ".d.ts",
+    "**/*.ts",
+    "**/*.tsx",
+    ".next/types/**/*.ts",
+    "App.tsx",
+    "nativewind-env.d.ts"
+  ]
 }
